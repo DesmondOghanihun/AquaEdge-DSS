@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research work and acknowledge the author."
+title: "AquaEdge-DSS: Telecommunications-Enabled Edge AI Framework for Aquaculture Water Quality Monitoring and Decision Support in Developing Countries"
+abstract: >-
+  A reproducible implementation of a four-layer framework for intelligent
+  aquaculture water-quality monitoring and decision support. The framework
+  integrates physicochemical sensing, telecommunications using LoRaWAN and
+  NB-IoT, edge artificial intelligence using Random Forest and XGBoost,
+  and a React Native mobile decision-support prototype. It includes
+  leakage-audited machine learning evaluation, telecommunications performance
+  simulations, energy consumption comparisons, and publication-quality
+  research figures. The Random Forest model achieved 96.29% accuracy under
+  the reported noise-injected evaluation protocol.
+authors:
+  - family-names: "Ugegeh"
+    given-names: "Desmond Oghanihun"
+    orcid: "https://orcid.org/0000-0001-5678-9205"
+    affiliation: "Department of Marine Science, Faculty of Science, University of Delta, Agbor, Delta State, Nigeria"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/DesmondOghanihun/AquaEdge-DSS"
+keywords:
+  - aquaculture
+  - artificial-intelligence
+  - machine-learning
+  - edge-ai
+  - water-quality-monitoring
+  - lorawan
+  - nb-iot
+  - telecommunications
+  - decision-support-system
+  - precision-aquaculture
+  - environmental-monitoring
+  - random-forest
+  - xgboost
+  - react-native
+  - developing-countries
